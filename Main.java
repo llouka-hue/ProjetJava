@@ -9,5 +9,8 @@ public class Main {
         p2.setAge(18);
         System.out.println("Après anniversaire :");
         p2.afficherInfos();
+
+        Etudiant e1 = new Etudiant("Léa", 19, "Informatique");
+        e1.afficherEtudiant();
     }
 }
