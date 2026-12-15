@@ -14,6 +14,14 @@ public class Etudiant extends Personne {
         this.filiere = filiere;
     }
 
+    public boolean changerFiliere(String nouvelleFiliere) {
+        if (nouvelleFiliere != null && !nouvelleFiliere.trim().isEmpty()) {
+            this.filiere = nouvelleFiliere.trim();
+            return true;
+        }
+        return false;
+    }
+
     public void afficherEtudiant() {
         afficherInfos();
         System.out.println("Filière : " + filiere);

@@ -12,5 +12,10 @@ public class Main {
 
         Etudiant e1 = new Etudiant("Léa", 19, "Informatique");
         e1.afficherEtudiant();
+
+        if (e1.changerFiliere("Mathématiques")) {
+            System.out.println("Après changement de filière :");
+            e1.afficherEtudiant();
+        }
     }
 }
